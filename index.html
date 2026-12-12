@@ -1,1 +1,262 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#080b12">
 
+<title>INQUISITIVE TOOLS | Engineering Toolkit</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head><body><!-- PARTICLE BACKGROUND -->
+<canvas id="particles"></canvas>
+
+<!-- SYSTEM BOOT SCREEN -->
+<div id="boot-screen">
+
+    <div class="boot-content">
+
+        <div class="boot-logo">
+            INQUISITIVE<span>.</span>
+        </div>
+
+        <p>ENGINEERING SYSTEMS</p>
+
+        <div class="loader">
+            <div id="loader-bar"></div>
+        </div>
+
+        <div id="boot-status">
+            INITIALIZING SYSTEM...
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- MAIN WEBSITE -->
+
+<header class="header">
+
+    <div class="logo">
+        INQUISITIVE<span>.</span>
+    </div>
+
+    <div class="system-status">
+        <span class="status-dot"></span>
+        SYSTEM ONLINE
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-label">
+            <span>01</span>
+            ENGINEERING TOOLKIT
+        </div>
+
+        <h1>
+            Tools for<br>
+            <span>Curious Minds.</span>
+        </h1>
+
+        <p class="description">
+            Explore, calculate and understand.
+            A digital workspace designed for
+            students, engineers and innovators.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button onclick="scrollToTools()" class="primary-btn">
+                EXPLORE TOOLS ↘
+            </button>
+
+            <span class="version">
+                VERSION 2.0
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOOLS SECTION -->
+
+    <section class="tools-section" id="tools">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">AVAILABLE MODULES / 05</span>
+                <h2>Explore Tools</h2>
+            </div>
+
+            <span class="module-status">ALL SYSTEMS READY</span>
+
+        </div>
+
+
+        <div class="tool-grid">
+
+            <!-- UNIT CONVERTER -->
+
+            <div class="card" onclick="openTool('converter')">
+
+                <span class="card-number">01 / CONVERSION</span>
+
+                <div class="card-icon">⇄</div>
+
+                <h3>Unit Converter</h3>
+
+                <p>
+                    Convert length, mass and other
+                    engineering measurements.
+                </p>
+
+                <span class="card-arrow">↗</span>
+
+            </div>
+
+
+            <!-- OHM LAW -->
+
+            <div class="card" onclick="openTool('ohm')">
+
+                <span class="card-number">02 / ELECTRICAL</span>
+
+                <div class="card-icon">ϟ</div>
+
+                <h3>Ohm's Law</h3>
+
+                <p>
+                    Calculate voltage, current,
+                    resistance and power.
+                </p>
+
+                <span class="card-arrow">↗</span>
+
+            </div>
+
+
+            <!-- CGPA -->
+
+            <div class="card" onclick="openTool('cgpa')">
+
+                <span class="card-number">03 / ACADEMIC</span>
+
+                <div class="card-icon">∑</div>
+
+                <h3>CGPA Calculator</h3>
+
+                <p>
+                    Calculate your average grade
+                    points and estimated percentage.
+                </p>
+
+                <span class="card-arrow">↗</span>
+
+            </div>
+
+
+            <!-- SCIENTIFIC -->
+
+            <div class="card" onclick="openTool('scientific')">
+
+                <span class="card-number">04 / MATHEMATICS</span>
+
+                <div class="card-icon">√</div>
+
+                <h3>Scientific Calculator</h3>
+
+                <p>
+                    Perform scientific and
+                    mathematical calculations.
+                </p>
+
+                <span class="card-arrow">↗</span>
+
+            </div>
+
+
+            <!-- FORMULA -->
+
+            <div class="card" onclick="openTool('formula')">
+
+                <span class="card-number">05 / KNOWLEDGE</span>
+
+                <div class="card-icon">π</div>
+
+                <h3>Formula Library</h3>
+
+                <p>
+                    Explore important engineering
+                    formulas and equations.
+                </p>
+
+                <span class="card-arrow">↗</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOOL WORKSPACE -->
+
+    <section id="workspace" class="workspace hidden">
+
+        <div class="workspace-header">
+
+            <div>
+                <span class="section-label">ACTIVE MODULE</span>
+                <h2 id="workspace-title">TOOL</h2>
+            </div>
+
+            <button class="close-btn" onclick="closeTool()">
+                ✕ CLOSE
+            </button>
+
+        </div>
+
+        <div id="tool-content" class="tool-content"></div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            INQUISITIVE<span>.</span>
+        </div>
+
+        <p>THINK. BUILD. QUESTION.</p>
+
+        <p class="copyright">
+            © 2026 INQUISITIVE TOOLS
+            <br>
+            BUILT FOR CURIOUS ENGINEERS.
+        </p>
+
+    </footer>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
